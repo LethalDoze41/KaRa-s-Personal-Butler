@@ -1,52 +1,5 @@
 [
   {
-    "week_start": "2026-11-08",
-    "days": [
-      {
-        "day": "Sunday",
-        "breakfast": "Steamed Oats & Mixed Vegetable Idli served with Tomato-Coriander Chutney and 2 Boiled Egg Whites each",
-        "lunch": "Karnataka Hurali Kalu (Horse Gram) Saaru served with Steamed Brown Rice and Chow-Chow (Chayote) Palya (+ Pan-seared Herb Chicken Breast for Karthik)",
-        "dinner": "Leftover Karnataka Hurali Kalu Saaru served with Steamed Brown Rice and Chow-Chow Palya (+ Pan-seared Herb Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Monday",
-        "breakfast": "Samba Godhi (Cracked Wheat) Upma cooked with green peas, carrots, and minimal oil, served with 2 Boiled Egg Whites each",
-        "lunch": "Udupi-style Menaskai (Pineapple & Capsicum Curry) served with Steamed Foxtail Millet and Tomato Kosambari (+ Pan-seared Lemon Chicken Breast for Karthik)",
-        "dinner": "Leftover Udupi-style Menaskai served with Steamed Foxtail Millet and Tomato Kosambari (+ Pan-seared Lemon Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Tuesday",
-        "breakfast": "Steamed Chana Dal & Bottle Gourd Muthia (Dumplings) served with Mint Chutney and 2 Boiled Egg Whites each",
-        "lunch": "East Asian Tofu & Stir-Fried Bok Choy in Garlic-Ginger Sauce served with Steamed Brown Rice (+ Pan-seared Soy-Ginger Chicken Breast for Karthik)",
-        "dinner": "Leftover East Asian Tofu & Stir-Fried Bok Choy served with Steamed Brown Rice (+ Pan-seared Soy-Ginger Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Wednesday",
-        "breakfast": "Egg White & Spinach Omelet with tomatoes and herbs, served with 1 slice of multigrain toast",
-        "lunch": "Karnataka Hesaru Kalu (Whole Green Gram) Tovve served with Steamed Kodo Millet and Sorekayi (Bottle Gourd) Palya (+ Baked Spiced Chicken Breast for Karthik)",
-        "dinner": "Leftover Karnataka Hesaru Kalu Tovve served with Steamed Kodo Millet and Sorekayi Palya (+ Baked Spiced Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Thursday",
-        "breakfast": "Godhi (Whole Wheat) Rotti cooked with finely chopped dill leaves and onions, served with Fresh Tomato Chutney and 2 Boiled Egg Whites each",
-        "lunch": "Mediterranean Roasted Chickpea & Eggplant Stew served with Steamed Quinoa and Side Green Salad (+ Grilled Lemon-Herb Chicken Breast for Karthik)",
-        "dinner": "Leftover Mediterranean Roasted Chickpea & Eggplant Stew served with Steamed Quinoa and Side Green Salad (+ Grilled Lemon-Herb Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Friday",
-        "breakfast": "Steamed Whole Green Gram & Oats Idli served with Coconut-Coriander Chutney and 2 Boiled Egg Whites each",
-        "lunch": "Mangalorean Moogu (Green Gram) & Red Pumpkin Curry served with Steamed Red Rice and Cabbage-Carrot Poriyal (+ Pan-seared Pepper Chicken Breast for Karthik)",
-        "dinner": "Leftover Mangalorean Moogu & Red Pumpkin Curry served with Steamed Red Rice and Cabbage-Carrot Poriyal (+ Pan-seared Pepper Chicken Breast for Karthik)"
-      },
-      {
-        "day": "Saturday",
-        "breakfast": "Bajra (Pearl Millet) Dosa served with Flaxseed-Tomato Chutney and 2 Boiled Egg Whites each",
-        "lunch": "North Indian Amritsari Chana Masala served with 2 Whole Wheat Phulkas and Cucumber-Tomato Kosambari (+ Tandoori Pan-seared Chicken Breast for Karthik)",
-        "dinner": "Leftover North Indian Amritsari Chana Masala served with 2 Whole Wheat Phulkas and Cucumber-Tomato Kosambari (+ Tandoori Pan-seared Chicken Breast for Karthik)"
-      }
-    ]
-  },
-  {
     "week_start": "2026-11-15",
     "days": [
       {
@@ -184,6 +137,53 @@
         "breakfast": "Karnataka Akki Rotti made with Grated Carrots & Dill Leaves, served with Mint Chutney and 2 Boiled Egg Whites each",
         "lunch": "Italian Baked Tomato & Cannellini Bean Stew served with Steamed Quinoa and Roasted Zucchini (+ Pan-seared Garlic Chicken Breast for Karthik)",
         "dinner": "Leftover Italian Baked Tomato & Cannellini Bean Stew served with Steamed Quinoa and Roasted Zucchini (+ Pan-seared Garlic Chicken Breast for Karthik)"
+      }
+    ]
+  },
+  {
+    "week_start": "2026-12-06",
+    "days": [
+      {
+        "day": "Sunday",
+        "breakfast": "Karnataka Menthe Saavege (Fenugreek & Vegetable Rice Vermicelli Upma) served with Fresh Tomato-Coriander Chutney and 2 Boiled Egg Whites each",
+        "lunch": "Karnataka Bisi Bele Bath made with Brown Rice, Toor Dal & Mixed Vegetables, served with Cucumber Kosambari (+ Pan-seared Pepper-Lemon Chicken Breast for Karthik)",
+        "dinner": "Leftover Karnataka Bisi Bele Bath served with Cucumber Kosambari (+ Pan-seared Pepper-Lemon Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Monday",
+        "breakfast": "Steamed Foxtail Millet & Mixed Dal Idli served with Fresh Mint-Coconut Chutney and 2 Boiled Egg Whites each",
+        "lunch": "Mangalorean Low-Fat Basale (Malabar Spinach) & White Pumpkin Curry served with Steamed Kodo Millet and Beetroot Palya (+ Baked Herb Chicken Breast for Karthik)",
+        "dinner": "Leftover Mangalorean Low-Fat Basale & White Pumpkin Curry served with Steamed Kodo Millet and Beetroot Palya (+ Baked Herb Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Tuesday",
+        "breakfast": "East Asian Vegetable & Tofu Egg White Noodle-Style Soup with Baby Bok Choy and Mushrooms, served with 1 slice Whole Wheat Toast",
+        "lunch": "Mediterranean Chickpea, Quinoa & Cucumber Power Bowl with Lemon-Tahini Dressing (+ Pan-seared Oregano Chicken Breast for Karthik)",
+        "dinner": "Italian Low-Fat Lentil & Vegetable Soup in Tomato-Herb Broth, served with 1 slice Whole Wheat Toast (+ Pan-seared Garlic Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Wednesday",
+        "breakfast": "Karnataka Oats & Horse Gram Dosa served with Coriander-Garlic Chutney and 2 Boiled Egg Whites each",
+        "lunch": "Udupi Ridge Gourd (Heerekayi) & Moong Dal Saaru served with Steamed Brown Rice and Ivy Gourd (Tondekai) Stir-Fry (+ Baked Lemon-Pepper Chicken Breast for Karthik)",
+        "dinner": "Leftover Udupi Ridge Gourd & Moong Dal Saaru served with Steamed Brown Rice and Ivy Gourd Stir-Fry (+ Baked Lemon-Pepper Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Thursday",
+        "breakfast": "North Indian Sprouted Moong & Paneer Chilla served with Green Chutney and 2 Boiled Egg Whites each",
+        "lunch": "North Indian Low-Oil Chana Masala served with Steamed Red Rice and Cabbage-Carrot Salad (+ Pan-seared Tandoori Chicken Breast for Karthik)",
+        "dinner": "Leftover North Indian Low-Oil Chana Masala served with Steamed Red Rice and Cabbage-Carrot Salad (+ Pan-seared Tandoori Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Friday",
+        "breakfast": "Udupi Steamed Pumpkin & Ragi Appe served with Tomato-Flaxseed Chutney and 2 Boiled Egg Whites each",
+        "lunch": "Karnataka Cauliflower & Green Peas Saagu served with 2 Whole Wheat Phulkas and Carrot Kosambari (+ Baked Herb-Garlic Chicken Breast for Karthik)",
+        "dinner": "Leftover Karnataka Cauliflower & Green Peas Saagu served with 2 Whole Wheat Phulkas and Carrot Kosambari (+ Baked Herb-Garlic Chicken Breast for Karthik)"
+      },
+      {
+        "day": "Saturday",
+        "breakfast": "Mediterranean Egg White Omelet with Bell Peppers, Spinach, and Low-Fat Feta Cheese, served with 1 slice Whole Wheat Sourdough Bread",
+        "lunch": "East Asian Tofu, Edamame & Mixed Vegetable Stir-Fry served with Steamed Brown Rice (+ Pan-seared Soy-Ginger Chicken Breast for Karthik)",
+        "dinner": "Udupi Kumbalakai (Ash Gourd) & Chana Dal Majjige Huli served with Steamed Little Millet and Capsicum Palya (+ Baked Pepper Chicken Breast for Karthik)"
       }
     ]
   }
